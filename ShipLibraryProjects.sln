@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShipLibrary", "ShipLibrary\ShipLibrary.csproj", "{5CE5C82D-1234-49CB-88B2-F9CF3E836363}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShipShowCase", "ShipShowCase\ShipShowCase.csproj", "{EDE4A94D-893F-44D4-9F79-A8D0E8242F57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShipLibraryTest", "ShipLibraryTest\ShipLibraryTest.csproj", "{5C477D30-CB5B-4B7D-81C0-AE854BA5906D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5CE5C82D-1234-49CB-88B2-F9CF3E836363}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CE5C82D-1234-49CB-88B2-F9CF3E836363}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CE5C82D-1234-49CB-88B2-F9CF3E836363}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CE5C82D-1234-49CB-88B2-F9CF3E836363}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDE4A94D-893F-44D4-9F79-A8D0E8242F57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDE4A94D-893F-44D4-9F79-A8D0E8242F57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDE4A94D-893F-44D4-9F79-A8D0E8242F57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDE4A94D-893F-44D4-9F79-A8D0E8242F57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C477D30-CB5B-4B7D-81C0-AE854BA5906D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C477D30-CB5B-4B7D-81C0-AE854BA5906D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C477D30-CB5B-4B7D-81C0-AE854BA5906D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C477D30-CB5B-4B7D-81C0-AE854BA5906D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

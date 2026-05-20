@@ -1,0 +1,11 @@
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\bin\Debug\net8.0\ShipLibrary.deps.json
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\bin\Debug\net8.0\ShipLibrary.dll
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\bin\Debug\net8.0\ShipLibrary.pdb
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ShipLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ShipLibrary.AssemblyInfoInputs.cache
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ShipLibrary.AssemblyInfo.cs
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ShipLibrary.csproj.CoreCompileInputs.cache
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ShipLibrary.dll
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\refint\ShipLibrary.dll
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ShipLibrary.pdb
+D:\viktoriia\uni\cross\ShipLibraryProjects\ShipLibrary\obj\Debug\net8.0\ref\ShipLibrary.dll
